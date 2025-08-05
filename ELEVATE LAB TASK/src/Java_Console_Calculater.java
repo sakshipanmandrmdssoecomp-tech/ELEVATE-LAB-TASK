@@ -9,7 +9,7 @@ public class Java_Console_Calculater {
 
         do {
 
-            System.out.println("Choose an operation:");
+            System.out.println("\nChoose an operation:");
             System.out.println("1. Add");
             System.out.println("2. Subtract");
             System.out.println("3. Multiply");
