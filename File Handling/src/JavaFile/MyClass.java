@@ -1,0 +1,35 @@
+package JavaFile;
+
+import java.io.BufferedWriter;
+import java.io.File;
+import java.io.FileWriter;
+import java.io.IOException;
+import java.util.Scanner;
+
+public class MyClass {
+	public static void main(String args[]) throws IOException {
+		String path ="src/JavaFile/file1.txt";
+		
+		File file =new File(path);
+		
+		FileWriter fw = new FileWriter(file, true);
+		
+		BufferedWriter bw = new BufferedWriter(fw);
+		
+		System.out.println("Enter s1: ");
+		Scanner sc= new Scanner(System.in);
+		String s1 = sc.nextLine();
+		
+		bw.write(s1);
+		bw.newLine(); 
+		
+		System.out.println("done");
+		
+		bw.close();
+		fw.close();
+		
+		sc.close();
+				
+	}
+
+}

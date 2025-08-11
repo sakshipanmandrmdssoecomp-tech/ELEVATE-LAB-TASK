@@ -32,8 +32,8 @@ public class StudentRecordManagementSystem {
             System.out.println("5. Exit");
             System.out.print("Enter your choice: ");
             choice = scanner.nextInt();
-            scanner.nextLine(); // consume newline
-
+            scanner.nextLine(); 
+            
             switch (choice) {
                 case 1:
                     addStudent();
@@ -57,10 +57,11 @@ public class StudentRecordManagementSystem {
         } while (choice != 5);
     }
 
+    
     static void addStudent() {
         System.out.print("Enter ID: ");
         int id = scanner.nextInt();
-        scanner.nextLine(); // consume newline
+        scanner.nextLine(); 
         System.out.print("Enter Name: ");
         String name = scanner.nextLine();
         System.out.print("Enter Marks: ");
@@ -84,7 +85,7 @@ public class StudentRecordManagementSystem {
     static void updateStudent() {
         System.out.print("Enter ID of student to update: ");
         int id = scanner.nextInt();
-        scanner.nextLine(); // consume newline
+        scanner.nextLine(); 
 
         for (Student s : students) {
             if (s.id == id) {
